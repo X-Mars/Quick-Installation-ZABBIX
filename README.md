@@ -235,3 +235,9 @@ bash centos-7.sh
 
 **请给该项目一个star，您的点赞就是对我最大的支持与鼓励**
 [![Star History Chart](https://api.star-history.com/svg?repos=X-Mars/Quick-Installation-ZABBIX&type=Date)](https://star-history.com/#X-Mars/Quick-Installation-ZABBIX&Date)
+
+## 许可证
+
+本项目中由火星小刘（[X-Mars](https://github.com/X-Mars)）拥有版权并有权授权的原创脚本和文档采用 [MIT License](LICENSE)。允许免费使用（含商业使用）、修改和分发，但复制或分发软件的全部或实质性部分时，须保留原版权声明及许可声明。
+
+第三方材料不因本许可证而获得重新授权。包括 `mariadb_repo_setup`、`simkai.ttf`、`back/graphtree3.0.4.patch` 及第三方软件、图片和商标等，均由各自权利人及原有许可条款约束；没有明确许可的材料请先取得授权。
